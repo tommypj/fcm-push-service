@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.env
+.env.local
+# Firebase service-account keys must NEVER be committed
+*serviceAccount*.json
+*firebase-adminsdk*.json
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

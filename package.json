@@ -1,0 +1,40 @@
+{
+  "name": "fcm-push-service",
+  "version": "0.1.0",
+  "private": false,
+  "description": "A production push-notification service over FCM: device-token registry, deep-link routing, delivery tracking with invalid-token pruning, retry/backoff, and state-diff event generation.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Dan Tomescu",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "fcm-push-demo": "dist/demo.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo": "tsx src/demo.ts",
+    "test": "vitest run",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write ."
+  },
+  "peerDependencies": {
+    "firebase-admin": ">=12.0.0"
+  },
+  "peerDependenciesMeta": {
+    "firebase-admin": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.0.0",
+    "eslint": "^10.5.0",
+    "prettier": "^3.8.4",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.62.0",
+    "vitest": "^4.1.9"
+  }
+}
